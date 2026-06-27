@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>212 Promotions - Birmingham Showcase</title>
+    
+    <style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #050505; /* Deep, pitch black */
+    color: #ffffff; /* Stark white text for extreme contrast */
+    font-family: 'Impact', 'Arial Black', sans-serif; /* Loud, aggressive titles */
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    letter-spacing: 0.5px;
+}
+
+/* Header styled like a raw event flyer */
+header {
+    background: linear-gradient(135deg, #111111 0%, #000000 100%);
+    border: 3px solid #ff3333; /* Warning red border accent */
+    padding: 40px 25px;
+    margin-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: "LIVE FROM BIRMINGHAM";
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 0.7rem;
+    color: #ff3333;
+    font-family: monospace;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow: 3px 3px 0px #ff3333; /* Aggressive red shadow split */
+    letter-spacing: -1px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-family: 'Courier New', Courier, monospace;
+    color: #888888;
+    font-size: 0.9rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    color: #ff3333; /* Drill red warning labels */
+    font-family: 'Impact', sans-serif;
+    letter-spacing: 1px;
+}
+
+/* Hard links that look like menu buttons */
+a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    background: #111111;
+    padding: 5px 10px;
+    border: 1px solid #333333;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    transition: all 0.2s ease;
+}
+
+a:hover {
+    background-color: #ff3333;
+    color: #000000;
+    border-color: #ff3333;
+    font-weight: bold;
+}
+
+.video-container {
+    background: #111111;
+    border: 2px solid #222222;
+    padding: 15px;
+    margin-bottom: 35px;
+}
+
+.video-container h3 {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+    color: #888888;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+video {
+    width: 100%;
+    display: block;
+    border: 1px solid #333333;
+    filter: grayscale(20%) contrast(110%); /* Subtle grime filter effect */
+}
+
+/* Artist Cards styled like individual track drops */
+.artist-card {
+    background-color: #0d0d0d;
+    border: 1px solid #222222;
+    border-left: 5px solid #ff3333; /* Red stripe down the side */
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.artist-card h3 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+}
+
+.artist-links {
+    margin-bottom: 20px;
+}
+
+.artist-links a {
+    margin-right: 5px;
+}
+
+blockquote {
+    font-family: 'Courier New', Courier, monospace;
+    font-style: normal;
+    font-size: 0.95rem;
+    color: #d1d1d1;
+    background: #141414;
+    padding: 15px;
+    border-left: 2px dashed #333333;
+    line-height: 1.4;
+}
+</style>
+</head>
+<body>
+
+    <header>
+        <h1>212 Promotions</h1>
+        <p style="margin-bottom: 15px;">Showcasing Birmingham's upcoming talent.</p>
+        <p>
+            <a href="https://vm.tiktok.com/ZNRTWocvU/" target="_blank">
+                [ LINK: 212 PRODUCTIONS TIKTOK ]
+            </a>
+        </p>
+    </header>
+
+    <div class="video-section">
+        <h2>// FEATURED VIDEOS</h2>
+           
+        <div class="video-container">
+            <h3>Showcase Video 01</h3>
+            <video controls playsinline preload="metadata">
+                <source src="video1.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <!-- Showcase Video 02 -->
+        <div class="video-container">
+            <h3>Showcase Video 02</h3>
+            <video controls playsinline preload="metadata">
+                <source src="video2.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        </div>
+    </div>
+
+    <div class="artist-section">
+        <h2>// THE ARTISTS</h2>
+
+        <div class="artist-card">
+            <h3>RamzKB</h3>
+            <div class="artist-links">
+                <a href="https://vm.tiktok.com/ZNRTWEMnk/" target="_blank">TikTok</a> / 
+                <a href="https://open.spotify.com/artist/2MqNa4YdQJgETR4Mh5oVsb?si=ldPgTWA5RNuyy71Mw8K2iw" target="_blank">Spotify</a>
+            </div>
+            <blockquote>"“I try my hardest for me and mine”-RamzKB."</blockquote>
+        </div>
+
+        <div class="artist-card">
+            <h3>KR</h3>
+            <div class="artist-links">
+                <a href="https://vm.tiktok.com/ZNRTWvGS4/" target="_blank">TikTok</a>
+            </div>
+            <blockquote>"“i can’t lose im gonna be my mothers greatest little yute”-Kraftr."</blockquote>
+        </div>
+
+        <div class="artist-card">
+            <h3>Realist</h3>
+            <div class="artist-links">
+                <a href="https://vm.tiktok.com/ZNRT72tXV/" target="_blank">TikTok</a>
+            </div>
+            <blockquote>"“I don’t rap I speak what’s on my mind”-Realist."</blockquote>
+        </div>
+
+        <div class="artist-card">
+            <h3>Midoublez</h3>
+            <div class="artist-links">
+                <a href="https://vm.tiktok.com/ZNRT7Rf3Y/" target="_blank">TikTok</a> / 
+                <a href="https://open.spotify.com/artist/37TCHprh35CnfQtf8NV0KO?si=0dxr-dp3RQG2GlwpWxi3Yw" target="_blank">Spotify</a>
+            </div>
+            <blockquote>"“young ni**a from the trenches tryna make it”-Midoublez."</blockquote>
+        </div>
+    </div>
+
+</body>
+</html>
